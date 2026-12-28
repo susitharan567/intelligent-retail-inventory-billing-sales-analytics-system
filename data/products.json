@@ -1,0 +1,9 @@
+[
+    {
+        "type": "standard",
+        "sku": "P101",
+        "name": "keyboard",
+        "price": 999.0,
+        "stock": 5
+    }
+]
